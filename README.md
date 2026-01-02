@@ -53,22 +53,6 @@ Upon running the program, the user will be presented with the following menu:
    ```bash
    gcc student_management_system.c -o student_management_system
    ```
-4.
-
-## Compilation and Execution
-
-### Prerequisites
-
-- C compiler (e.g., GCC)
-
-### Compilation Steps:
-
-1. Open a terminal or command prompt.
-2. Navigate to the directory containing the `student_management_system.c` file.
-3. Run the following command to compile the program:
-   ```bash
-   gcc student_management_system.c -o student_management_system
-   ```
 4. After compilation run the program:
    ```bash
    ./student_management_system
